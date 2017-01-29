@@ -3,7 +3,7 @@
 
 -> download the JAR file:  
 
-https://github.com/tazzzan/rock_paper_scissors/blob/master/start_game.jar
+https://github.com/tazzzan/rock_paper_scissors/raw/master/start_game.jar
 
 -> change directory in console:
 
