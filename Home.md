@@ -1,8 +1,14 @@
 # If you want to try the game:
 
 
--> **download the JAR file:  **     https://github.com/tazzzan/rock_paper_scissors/blob/master/start_game.jar
+-> download the JAR file:  
 
--> **change directory in console: **cd ../../
+https://github.com/tazzzan/rock_paper_scissors/blob/master/start_game.jar
 
-->** type in console: **            java -jar start_game.jar
+-> change directory in console:
+
+cd ../../
+
+-> type in console:             
+
+java -jar start_game.jar
